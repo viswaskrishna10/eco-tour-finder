@@ -1,14 +1,62 @@
 body{
-font-family: Arial;
+margin:0;
+font-family:Arial, sans-serif;
+color:white;
 text-align:center;
-background:#e8f5e9;
 }
 
-.moving-title{
-animation: move 8s linear infinite;
+/* background image */
+
+body{
+background-image:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+background-size:cover;
+background-position:center;
+height:100vh;
 }
+
+/* header */
+
+header{
+background:rgba(0,0,0,0.6);
+padding:15px;
+}
+
+.title{
+font-size:40px;
+animation:move 10s linear infinite;
+}
+
+/* moving title */
 
 @keyframes move{
 0%{transform:translateX(-100%)}
 100%{transform:translateX(100%)}
+}
+
+/* hero section */
+
+.hero{
+margin-top:150px;
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:10px;
+width:60%;
+margin-left:auto;
+margin-right:auto;
+}
+
+/* button */
+
+.btn{
+background:#2ecc71;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#27ae60;
 }
